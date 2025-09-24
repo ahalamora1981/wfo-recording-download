@@ -1,0 +1,8 @@
+[server]
+hostname = "shared-wfe.verint.live"
+username = "Johnny.Tao@vcorp.live"
+password = "19810611"
+timeout = 600
+
+[logs]
+retention = "30 days"
